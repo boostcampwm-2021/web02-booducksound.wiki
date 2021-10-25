@@ -17,8 +17,10 @@
 ## 📅 Record
 <details>
   <summary>1주차</summary>
-  <a href="">Day0</a>
-  <a href="">Day1 데일리스크럼</a>
+  <ul>
+  <li><a href="">Day0</a></li>
+  <li><a href="">Day1</a></li>
+  </ul>
 </details>
 
 ## 📚 Learns
