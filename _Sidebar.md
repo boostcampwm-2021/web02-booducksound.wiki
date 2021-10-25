@@ -9,7 +9,7 @@
 
 ### 📂 Project
 기술 스택
-백로그
+[백로그](https://github.com/boostcampwm-2021/web02-booducksound/wiki/%EB%B0%B1%EB%A1%9C%EA%B7%B8)
 API 명세
 데이터베이스 ERD
 고민거리
