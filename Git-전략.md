@@ -3,7 +3,7 @@
 ## 브랜치 전략
 
 <div align="center">
-  <img src="https://user-images.githubusercontent.com/72855455/138676813-a2079946-a3c0-4347-aeb5-440b431465d1.png" width="50%"/>
+  <img src="https://user-images.githubusercontent.com/72855455/138676813-a2079946-a3c0-4347-aeb5-440b431465d1.png" width="70%"/>
 </div>
 
 기본적으로 `Git-flow` 전략을 따릅니다.
