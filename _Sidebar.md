@@ -1,5 +1,5 @@
 ## 🏠 Home
-- [소개](https://github.com/leetaewook/web02-booducksound/wiki)
+- [소개](https://github.com/boostcampwm-2021/web02-booducksound/wiki/%EC%86%8C%EA%B0%9C)
 
 ## ⚖ Rules
 
