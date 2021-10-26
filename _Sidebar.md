@@ -15,7 +15,7 @@
 - [고민거리](https://github.com/boostcampwm-2021/web02-booducksound/wiki/%EA%B3%A0%EB%AF%BC-%EA%B1%B0%EB%A6%AC)
 
 ## 🤔 Concerns
-- 기술 스택 선정
+- [기술 스택 선정](https://github.com/boostcampwm-2021/web02-booducksound/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D-%EC%84%A0%EC%A0%95)
 
 ## 📅 Record
 <details>
