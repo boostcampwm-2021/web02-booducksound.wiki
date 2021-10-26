@@ -1,3 +1,4 @@
+# 🐈 Git 전략
 ## 브랜치 전략
 
 <div align="center">
