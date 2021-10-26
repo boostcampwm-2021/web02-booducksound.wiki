@@ -16,7 +16,7 @@
 ## 🤔 Issues
 - [기술 선정](https://github.com/boostcampwm-2021/web02-booducksound/wiki/%EA%B8%B0%EC%88%A0-%EC%84%A0%EC%A0%95)
 
-## 📅 Record
+## 📅 Records
 <details>
   <summary>1주차</summary>
   <ul>
