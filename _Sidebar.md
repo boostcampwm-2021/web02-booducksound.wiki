@@ -29,6 +29,4 @@
 </details>
 
 ## 📚 Learns
-- [초기 설정](https://polydactyl-hose-2d1.notion.site/TypeScript-React-Next-js-ESLint-Prettier-Express-Nodemon-ESLint-Prettier-90439394bfa749738208c8589499e147)
-- [Next.js](https://polydactyl-hose-2d1.notion.site/Next-js-20247c6f1654440f8d20aadb8ebe4340)
-
+- [프로젝트 초기 설정](https://polydactyl-hose-2d1.notion.site/TypeScript-React-Next-js-ESLint-Prettier-Express-Nodemon-ESLint-Prettier-90439394bfa749738208c8589499e147)
