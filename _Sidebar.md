@@ -26,7 +26,7 @@
     <li><a href="https://thin-damselfly-73e.notion.site/Day-1-a177705f6aa043b5b5111c99aa754f7d" target="_blank">Day1</a></li>
     <li><a href="https://thin-damselfly-73e.notion.site/Day-2-fbec683c85db4f329fbb171884aaa4a5" target="_blank">Day2</a></li>
     <li><a href="https://thin-damselfly-73e.notion.site/Day-3-501eefb8131f41b79b2d666a6315f8ac" target="_blank">Day3</a></li>
-    <li><a href="https://www.notion.so/Day-4-86df3af765c042d992863ed38f2134f8" target="_blank">Day4</a></li>
+    <li><a href="https://thin-damselfly-73e.notion.site/Day-4-86df3af765c042d992863ed38f2134f8" target="_blank">Day4</a></li>
   </ul>
 </details>
 
