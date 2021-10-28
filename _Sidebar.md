@@ -13,6 +13,7 @@
 - [백로그](https://docs.google.com/spreadsheets/d/1hkYKBwJsvGKt0R97B90KXuOqpwD8KcIyOTHcTGO9qLc/edit#gid=0)
 - [API 명세](https://github.com/boostcampwm-2021/web02-booducksound/wiki/API-%EB%AA%85%EC%84%B8)
 - [데이터베이스 ERD](https://github.com/boostcampwm-2021/web02-booducksound/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-ERD)
+- [폴더 구조](https://github.com/boostcampwm-2021/web02-booducksound/wiki/%ED%8F%B4%EB%8D%94-%EA%B5%AC%EC%A1%B0)
 
 ## 🤔 Issues
 - [기술 선정](https://github.com/boostcampwm-2021/web02-booducksound/wiki/%EA%B8%B0%EC%88%A0-%EC%84%A0%EC%A0%95)
