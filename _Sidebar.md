@@ -29,6 +29,9 @@
     <li><a href="https://thin-damselfly-73e.notion.site/Day-4-86df3af765c042d992863ed38f2134f8" target="_blank">Day4</a></li>
     <li><a href="https://thin-damselfly-73e.notion.site/Day-5-7bbc79dae7bc453ba85fdafdd26dd2f2" target="_blank">Day5 회고</a></li>
   </ul>
+  <summary>2주차</summary>
+  <ul>
+  </ul>
 </details>
 
 ## 📚 Learns
