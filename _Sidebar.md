@@ -33,6 +33,7 @@
 <details>
   <summary>2주차</summary>
   <ul>
+    <li><a href="https://thin-damselfly-73e.notion.site/Day-6-9f37535b8b594b65b9160ddd1bba2a3b" target="_blank">Day6</a></li>
   </ul>
 </details>
 
