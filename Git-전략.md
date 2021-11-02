@@ -20,7 +20,8 @@
 | fix   | 버그 수정     |
 | docs  | 문서 수정     |
 | style | 코드 포맷팅, 코드변경이 없는 경우 |
-| refactor | 코드 리펙토링     |
+| refactor | 코드 리팩토링     |
+| improve | 코드 개선     |
 | test     | 테스트 코드, 리펙토링 테스트 코드 추가   |
 | chore    | 빌드 업무 수정, 패키지 매니저 수정     |
 | design   | HTML, CSS 등 디자인 작성 |
