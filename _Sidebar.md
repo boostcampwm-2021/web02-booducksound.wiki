@@ -35,6 +35,7 @@
   <ul>
     <li><a href="https://thin-damselfly-73e.notion.site/Day-6-9f37535b8b594b65b9160ddd1bba2a3b" target="_blank">Day6</a></li>
     <li><a href="https://thin-damselfly-73e.notion.site/Day-7-b91a9b689b14489da9165d64e0528ecd" target="_blank">Day7</a></li>
+    <li><a href="https://thin-damselfly-73e.notion.site/Day-8-ce73310d0aeb424d8d24992f2ad7b27d" target="_blank">Day8</a></li>
   </ul>
 </details>
 
