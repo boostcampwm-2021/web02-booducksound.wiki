@@ -38,6 +38,7 @@
     <li><a href="https://thin-damselfly-73e.notion.site/Day-8-ce73310d0aeb424d8d24992f2ad7b27d" target="_blank">Day8</a></li>
     <li><a href="https://thin-damselfly-73e.notion.site/Day-9-49bc7dacb5cc4c0591f264ef33d0a91e" target="_blank">Day9</a></li>
     <li><a href="https://thin-damselfly-73e.notion.site/Day-10-dd0442c5eea1499caf83f37dc98f8de5" target="_blank">Day10</a></li>
+    <li><a href="https://github.com/boostcampwm-2021/web02-booducksound/wiki/2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0">회고</a></li>
   </ul>
 </details>
 
