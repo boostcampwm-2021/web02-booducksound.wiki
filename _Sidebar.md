@@ -46,7 +46,7 @@
     <li><a href="https://amenable-side-139.notion.site/day-11-8d68da188d2c43f7a804cb315f29b2bc" target="_blank">Day11</a></li>
     <li><a href="https://amenable-side-139.notion.site/day-12-e8fd74ae8bee4257b0d04066ce7198e3" target="_blank">Day12</a></li>
     <li><a href="https://github.com/boostcampwm-2021/web02-booducksound/wiki/Week-3.-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98" target="_blank">피어세션</a>
-    <li><a href="https://github.com/boostcampwm-2021/web02-booducksound/wiki/Week-3.-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98" target="_blank">회고</a></li>
+    <li><a href="https://github.com/boostcampwm-2021/web02-booducksound/wiki/Week-3.-%ED%9A%8C%EA%B3%A0" target="_blank">회고</a></li>
   </ul>
 </details>
 
