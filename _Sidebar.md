@@ -49,6 +49,11 @@
     <li><a href="https://github.com/boostcampwm-2021/web02-booducksound/wiki/Week-3.-%ED%9A%8C%EA%B3%A0" target="_blank">회고</a></li>
   </ul>
 </details>
+<details>
+  <summary>4주차</summary>
+    <li><a href="https://amenable-side-139.notion.site/day-16-ad6f4f574b1a4fe0a734ad5dcba56909" target="_blank">Day16</a></li>
+  </ul>
+</details>
 
 ## 📚 Learns
 - [초기 설정](https://polydactyl-hose-2d1.notion.site/TypeScript-React-Next-js-ESLint-Prettier-Express-Nodemon-ESLint-Prettier-90439394bfa749738208c8589499e147)
