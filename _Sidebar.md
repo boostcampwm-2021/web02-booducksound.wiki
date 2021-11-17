@@ -53,6 +53,7 @@
   <summary>4주차</summary>
     <li><a href="https://amenable-side-139.notion.site/day-16-ad6f4f574b1a4fe0a734ad5dcba56909" target="_blank">Day16</a></li>
     <li><a href="https://amenable-side-139.notion.site/day-17-3263f61fa313441f9bcab2be2d4db76e" target="_blank">Day17</a></li>
+    <li><a href="https://amenable-side-139.notion.site/day-18-128d3faefbbc414eb33ef5b2228cebd6" target="_blank">Day18</a></li>
   </ul>
 </details>
 
