@@ -63,11 +63,11 @@
     <li><a href="https://amenable-side-139.notion.site/day-22-569842e02cb24031b4d32083f4fe05b3" target="_blank">Day22</a></li>
     <li><a href="https://amenable-side-139.notion.site/day-24-20c91d3832fd433d86f0456a7f4bab0c" target="_blank">Day24</a></li>
     <li><a href="https://hackmd.io/a9MOL-IqR1CUiUmAcitKFw" target="_blank">피어세션</a></li>
-    <li><a href="https://amenable-side-139.notion.site/day-25-1c146cce01c44d06a6803649af7d2754" target="_blank">Day25</a></li>
   </ul>
 </details>
 <details>
   <summary>6주차</summary>
+  <li><a href="https://amenable-side-139.notion.site/day-26-1c146cce01c44d06a6803649af7d2754" target="_blank">Day26</a></li>
 </details>
 
 
