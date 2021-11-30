@@ -19,6 +19,7 @@
 - [기술 선정](https://github.com/boostcampwm-2021/web02-booducksound/wiki/%EA%B8%B0%EC%88%A0-%EC%84%A0%EC%A0%95)
 - [컴포넌트 최적화](https://mellow-ethernet-69e.notion.site/7394cbecb5cf4c17a2c05edfacaf0854)
 - [FFMPEG](https://mellow-ethernet-69e.notion.site/FFMPEG-c6286c623254427b8d4130efa670d273)
+- [MongoDB](https://mellow-ethernet-69e.notion.site/MongoDB-f8bc32e473bb4f36a8854a3de2fc780e)
 
 ## 📅 Records
 <details>
