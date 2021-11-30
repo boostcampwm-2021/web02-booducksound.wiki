@@ -95,12 +95,3 @@
 - 해당 플레이리스트가 플레이 될 때, 저장되어 있던 URL을 ytdl 라이브러리가 파싱하여 googleVideo의 실제 weba 파일이 저장되어 있는 저장소의 URL을 만듭니다.
 - 서버는 googleVideo에 저장되어 있는 weba 파일을 오디오 스트림을 통해 전달 받고, 클라이언트에게 중개해줍니다.
 
-## Link 🎈
-
-<div align=center>
-  
-| [기술 스택](https://github.com/boostcampwm-2021/web02-booducksound/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D) | [디자인](https://www.figma.com/file/gLcrrYjkIrJPcMDj1RfisT/Untitled?node-id=0%3A1) | [백로그](https://docs.google.com/spreadsheets/d/1hkYKBwJsvGKt0R97B90KXuOqpwD8KcIyOTHcTGO9qLc/edit#gid=0) | [API 명세](https://github.com/boostcampwm-2021/web02-booducksound/wiki/API-%EB%AA%85%EC%84%B8) | [폴더 구조](https://github.com/boostcampwm-2021/web02-booducksound/wiki/%ED%8F%B4%EB%8D%94-%EA%B5%AC%EC%A1%B0) | [전체 Wiki](https://github.com/boostcampwm-2021/web02-booducksound/wiki) |
-|---|---|---|---|---|---|
-  
-</div>
-
