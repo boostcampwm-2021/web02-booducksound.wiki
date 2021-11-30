@@ -17,6 +17,7 @@
 
 ## 🤔 Issues
 - [기술 선정](https://github.com/boostcampwm-2021/web02-booducksound/wiki/%EA%B8%B0%EC%88%A0-%EC%84%A0%EC%A0%95)
+- [유튜브 노래 스트림](https://github.com/boostcampwm-2021/web02-booducksound/wiki/%EC%9C%A0%ED%8A%9C%EB%B8%8C-%EB%85%B8%EB%9E%98-%EC%8A%A4%ED%8A%B8%EB%A6%BC)
 - [컴포넌트 최적화](https://mellow-ethernet-69e.notion.site/7394cbecb5cf4c17a2c05edfacaf0854)
 - [FFMPEG](https://mellow-ethernet-69e.notion.site/FFMPEG-c6286c623254427b8d4130efa670d273)
 - [MongoDB](https://mellow-ethernet-69e.notion.site/MongoDB-f8bc32e473bb4f36a8854a3de2fc780e)
